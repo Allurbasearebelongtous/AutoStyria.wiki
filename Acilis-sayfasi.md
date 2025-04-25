@@ -22,13 +22,12 @@ Eklentinin 3 görevi vardır.
 ![image](https://github.com/user-attachments/assets/95ffb38a-465d-42db-9c09-2298c2da238f)
 
 
-Eger "preparation will start at" denen yere  bakarsaniz, dikkat ettiyseniz, girdiginiz kayit (register at) saatinin 10 dakika oncesini gosteriyor. Bu sureyi hazirlik saati olarak plugin kendi ayarliyor. Bunun sebebi fazla zaman kaybetmeden, nezaman kayitlar acilirsa kayit olabilmen. Bu yuzden
- girdiginiz kayit (register at) saati cok onemli. kayit saatinin SRO ya uymasi gerek ki sorun cikmasin.
+Eger "preparation will start at" denen yere  bakarsaniz, dikkat ettiyseniz, girdiginiz kayit (register at) saatinin 10 dakika oncesini gosteriyor. Bu sureyi hazirlik saati olarak plugin kendi ayarliyor. Bunun sebebi fazla zaman kaybetmeden, nezaman kayitlar acilirsa kayit olabilmemizi saglamakdir. Bu yuzden girdiginiz kayit (register at) saati cok onemli. Kayit saatinin SRO ya uymasi gerek ki sorun cikmasin.
 
 ![image](https://github.com/user-attachments/assets/ef517d3d-5761-4193-ace1-8ac5a664ae6b)
 
-Buna ek olarak, Generate dugmesi kondisyonlari oluşturacak ve bunları başlangıç ​​profilinize ekleyecektir.
-Ornek veriyim, benim karakterimin başlangıç ​​profili yöneticide "DefaultParty" olarak ayarlı. Generate dugmesine bastigimda assagidaki kondisyonlari plugin  profilime yazdi. Bu kondisyonlar sizin normal bot durumunu etkilemez saat ve gunleri uymadigi surece.
+Buna ek olarak, Generate dugmesine bastiginiz an, eklentimiz, kondisyonlari oluşturacak ve bunları başlangıç ​​profilinize ekleyecektir.
+Ornek veriyim, benim karakterimin başlangıç ​​profili yöneticide "DefaultParty" olarak ayarlı. Generate dugmesine bastigimda assagidaki kondisyonlari eklenti, profilime yazdi.
 
 ![image](https://github.com/user-attachments/assets/cd1b4cfa-99d3-4636-9068-b31e4d3415d4)
 ![image](https://github.com/user-attachments/assets/e4a64470-1ca6-4e8d-a29e-fed5a4ecdf8b)
