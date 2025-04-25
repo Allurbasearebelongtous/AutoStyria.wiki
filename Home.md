@@ -46,3 +46,6 @@ There is nothing else should be done on your end. it should do the preperation, 
 - Disable plug in : Self explanatory. activating this will disable the plug in for this character.
 - disconnect after styria complete :  By default once the styria is complete, bot goes back to default profile and continues botting from where it stopped. However if you want to recover your shard fatique time, its recommended that you keep this active.
 - let plugin register for styrie :  if you want the plugin to send registration opcodes on its own you can activate this. This only works for ISRO at the moment as i don't have the opcodes for other clients.
+
+### KNOWN ISSUES
+- If your starting profile has party matching registration active, your char won't be able to go to styria. this is because if you have a party matching active, you cannot equip the job dress.
