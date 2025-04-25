@@ -49,3 +49,4 @@ There is nothing else should be done on your end. it should do the preperation, 
 
 ### KNOWN ISSUES
 - If your starting profile has party matching registration active, your char won't be able to go to styria. this is because if you have a party matching active, you cannot equip the job dress.
+- plugin doesn't work on 31.0.8. The reason for this is because bot is not calling python functions correctly. the plugin is developed on 31.0.1 and has no known issues. untill a bot fix, its recommended to use a version that doesn't have this python function callback problem
