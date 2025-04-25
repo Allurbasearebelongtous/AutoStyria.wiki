@@ -46,3 +46,4 @@ Sizin tarafınızdan yapılması gereken başka bir şey yok. Styria etkinliği 
 
 ### BİLİNEN SORUNLAR
 - Başlangıç ​​profilinizde parti eşleştirme kaydı aktifse, karakteriniz Styria'ya gidemez. Bunun nedeni, parti eşleştirmesi aktifse, iş kıyafetini giyememenizdir.
+- eklenti 31.0.8'de çalışmıyor. Bunun nedeni botun python fonksiyonlarını doğru şekilde çağırmamasıdır. eklenti 31.0.1'de geliştirildi ve bilinen bir sorunu yok. bir bot düzeltmesi yapılana kadar,  python fonksiyon çağırma sorunu olmayan bir bot sürümunun kullanılması önerilir
