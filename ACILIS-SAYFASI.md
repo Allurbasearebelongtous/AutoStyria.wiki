@@ -27,23 +27,23 @@ Eger "preparation will start at" denen yere  bakarsaniz, dikkat ettiyseniz, gird
 
 ![image](https://github.com/user-attachments/assets/ef517d3d-5761-4193-ace1-8ac5a664ae6b)
 
-Buna ek olarak, Generate butonu Conditionlari oluşturacak ve bunları başlangıç ​​profilinize ekleyecektir.
-ornek veriyim, benim karakterimin başlangıç ​​profili yöneticide "DefaultParty" olarak ayarlı.Generate dugmesine bastigimda assagidaki conditionlar profilime yazildi.
-![image](https://github.com/user-attachments/assets/cd1b4cfa-99d3-4636-9068-b31e4d3415d4)
+Buna ek olarak, Generate dugmesi kondisyonlari oluşturacak ve bunları başlangıç ​​profilinize ekleyecektir.
+Ornek veriyim, benim karakterimin başlangıç ​​profili yöneticide "DefaultParty" olarak ayarlı. Generate dugmesine bastigimda assagidaki kondisyonlari plugin  profilime yazdi. Bu kondisyonlar sizin normal bot durumunu etkilemez saat ve gunleri uymadigi surece.
 
+![image](https://github.com/user-attachments/assets/cd1b4cfa-99d3-4636-9068-b31e4d3415d4)
 ![image](https://github.com/user-attachments/assets/e4a64470-1ca6-4e8d-a29e-fed5a4ecdf8b)
 
-Once the above conditions met, bot will kick start the preperation and proceed with the rest of the tasks as they required.
 
-There is nothing else should be done on your end. it should do the preperation, registration and completion tasks as the styria event progresses from registration to completion stages. Please note the registration step only works for ISRO at the moment unless someone can give me the op code for other clients...
+Sizin tarafınızdan yapılması gereken başka bir şey yok. Styria etkinliği ilerledikce, plugin gerekli olan kayit ve tamamlama gorevlerini halleder.
 
-### ADDITIONAL SETTINGS
+### EK AYARLAR
+
 ![image](https://github.com/user-attachments/assets/2d4d5f0a-96e7-45af-b25b-414b67e9c010)
 
-- Ignore unequipping job item : once the styria ends, plugin ignores unequipping the job item. this is usefull if you started the styria without the job suit and want to continue without unequpping the job item.
-- Disable plug in : Self explanatory. activating this will disable the plug in for this character.
-- disconnect after styria complete :  By default once the styria is complete, bot goes back to default profile and continues botting from where it stopped. However if you want to recover your shard fatique time, its recommended that you keep this active.
-- let plugin register for styrie :  if you want the plugin to send registration opcodes on its own you can activate this. This only works for ISRO at the moment as i don't have the opcodes for other clients.
+- Ignore unequipping job item : Styria sona erdiğinde, eklenti iş elbisesinin çıkarılmasını görmezden gelir.
+- Disable plug in : bu karakter için eklentiyi devre dışı birakir.
+- disconnect after styria complete :  styria tamamlandığında, normalde baslangic profiline geri döner ve kaldığı yerden kasmaya  devam eder. Ancak, shard fatigue sürenizi yukseltmek istiyorsanız, bu secenegi kullanarak oyundan cikip geri girebilirsiniz.
+- let plugin register for styrie :  eklentinin kendi başına, kayıt opkodları göndermesini istiyorsanız bunu tikli tutun. Bu şu anda yalnızca ISRO için çalışıyor çünkü diğer sro clientlarinda degilim. (eger bilen varsa soyleyin atariz onlari icine)
 
-### KNOWN ISSUES
-- If your starting profile has party matching registration active, your char won't be able to go to styria. this is because if you have a party matching active, you cannot equip the job dress.
+### BİLİNEN SORUNLAR
+- Başlangıç ​​profilinizde parti eşleştirme kaydı aktifse, karakteriniz Styria'ya gidemez. Bunun nedeni, parti eşleştirmesi aktifse, iş kıyafetini giyememenizdir.
