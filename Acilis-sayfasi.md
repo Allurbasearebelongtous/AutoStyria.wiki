@@ -47,7 +47,7 @@ Bu işlemler sonrasında sizin manuel olarak yapmanız gereken herhangi bir işl
 
 * Disconnect after Styria complete: Normalde, Styria sonrası bot eski profiline dönüp kaldığı yerden kasmaya devam eder. Ancak shard fatigue sürenizi yenilemek istiyorsanız, bu seçeneği işaretleyerek karakterin oyundan çıkmasını sağlayabilirsiniz.
 
-* Let plugin register for Styria: Eklentinin kendi başına kayıt işlemlerini gerçekleştirmesini isterseniz bu seçeneği açık bırakın. Bu özellik yalnızca ISRO için geçerlidir; diğer SRO istemcilerinde test edilmemiştir. (Bilen varsa, diğer client desteklerini ekleyebiliriz.)
+* Let plugin register for Styria: Eklentinin kendi başına kayıt işlemlerini gerçekleştirmesini isterseniz bu seçeneği açık bırakın. Bu özellik yalnızca ISRO için geçerlidir; diğer SRO clientlarda test edilmemiştir. (Bilen varsa, diğer client op-kodlarını paylaşın, ekleyelim.)
 
 ### BİLİNEN SORUNLAR
 * Başlangıç profilinizde parti eşleştirme kaydı aktifse, karakter Styria’ya gidemez. Çünkü bu durumda iş kıyafeti giyilemez.
