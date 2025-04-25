@@ -1,12 +1,13 @@
 Welcome to the AutoStyria wiki!
 
+### INTRO
 AutoStyria is an additional plugin that can be added to phbot to automate styria registration.
 The plugin has 3 tasks.
 - Preperation : ensuring the bot stops botting, returns town, leaves party and equips job item than walks to Arena NPC on any one of the town.
 - Registration : Once the registration conditions are met, the bot can submit stria registration.
 - Completion. : Once the styria event ends, bot can return back to previous training area to continue botting or disconnect to recover some shard fatique.
 
-Setting up the Plugin 
+### Setting up the Plugin 
 - download the AutoStyria.py file and place it into ..\Phbot\Plugins folder
 - On the bot window, select plugins tab. and select AutoStyria 
 
@@ -38,7 +39,7 @@ Once the above conditions met, bot will kick start the preperation and proceed w
 
 There is nothing else should be done on your end. it should do the preperation, registration and completion tasks as the styria event progresses from registration to completion stages. Please note the registration step only works for ISRO at the moment unless someone can give me the op code for other clients...
 
---------------------------------------------ADDITIONAL SETTINGS----------------------------------------------------------
+### ADDITIONAL SETTINGS
 ![image](https://github.com/user-attachments/assets/2d4d5f0a-96e7-45af-b25b-414b67e9c010)
 
 - Ignore unequipping job item : once the styria ends, plugin ignores unequipping the job item. this is usefull if you started the styria without the job suit and want to continue without unequpping the job item.
