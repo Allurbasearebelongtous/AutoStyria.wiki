@@ -9,20 +9,28 @@ The plugin has 3 tasks.
 Setting up the Plugin 
 - download the AutoStyria.py file and place it into ..\Phbot\Plugins folder
 - On the bot window, select plugins tab. and select AutoStyria 
+
 ![image](https://github.com/user-attachments/assets/e28e5eb8-56a3-4519-818d-429477b41200)
+
 - enter the time when the registration to styria happens on your local time. Also select which days are the styria event held by your client. Im on Sro and i am connecting from UK so the styria registration  during DTS time it start at 22:00 on friday and saturday. 
+
 ![image](https://github.com/user-attachments/assets/c472507a-cfb0-4e11-ba9d-434fecd186b8)
 
 - Click on Generate button. If all gone well, you should see the following log  in the bot log window.
+
 ![image](https://github.com/user-attachments/assets/95ffb38a-465d-42db-9c09-2298c2da238f)
 
 
 Note that "preparation will start at" now shows 10 minutes before the time you entered. 
+
 ![image](https://github.com/user-attachments/assets/ef517d3d-5761-4193-ace1-8ac5a664ae6b)
 In addition to this, generate button will generate preparation conditions and add them into your starting profile. 
 So for my character, my starting profile is set to "DefaultParty" in manager.
+
 ![image](https://github.com/user-attachments/assets/cd1b4cfa-99d3-4636-9068-b31e4d3415d4)
 
 Lets go to conditions and see whats showing 
+
 ![image](https://github.com/user-attachments/assets/e4a64470-1ca6-4e8d-a29e-fed5a4ecdf8b)
+
 Once the above conditions met, bot will kick start the preperation and proceed with the rest of the tasks as they required.
