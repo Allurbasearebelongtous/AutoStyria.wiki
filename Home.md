@@ -24,13 +24,24 @@ Setting up the Plugin
 Note that "preparation will start at" now shows 10 minutes before the time you entered. 
 
 ![image](https://github.com/user-attachments/assets/ef517d3d-5761-4193-ace1-8ac5a664ae6b)
+
 In addition to this, generate button will generate preparation conditions and add them into your starting profile. 
 So for my character, my starting profile is set to "DefaultParty" in manager.
 
 ![image](https://github.com/user-attachments/assets/cd1b4cfa-99d3-4636-9068-b31e4d3415d4)
 
-Lets go to conditions and see whats showing 
+Lets go to conditions and see whats showing!
 
 ![image](https://github.com/user-attachments/assets/e4a64470-1ca6-4e8d-a29e-fed5a4ecdf8b)
 
 Once the above conditions met, bot will kick start the preperation and proceed with the rest of the tasks as they required.
+
+There is nothing else should be done on your end. it should do the preperation, registration and completion tasks as the styria event progresses from registration to completion stages. Please note the registration step only works for ISRO at the moment unless someone can give me the op code for other clients...
+
+--------------------------------------------ADDITIONAL SETTINGS----------------------------------------------------------
+![image](https://github.com/user-attachments/assets/2d4d5f0a-96e7-45af-b25b-414b67e9c010)
+
+- Ignore unequipping job item : once the styria ends, plugin ignores unequipping the job item. this is usefull if you started the styria without the job suit and want to continue without unequpping the job item.
+- Disable plug in : Self explanatory. activating this will disable the plug in for this character.
+- disconnect after styria complete :  By default once the styria is complete, bot goes back to default profile and continues botting from where it stopped. However if you want to recover your shard fatique time, its recommended that you keep this active.
+- let plugin register for styrie :  if you want the plugin to send registration opcodes on its own you can activate this. This only works for ISRO at the moment as i don't have the opcodes for other clients.
