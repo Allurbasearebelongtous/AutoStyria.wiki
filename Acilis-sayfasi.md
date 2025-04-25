@@ -3,7 +3,7 @@ AutoStyria wiki ye hosgeldiniz
 ### GENEL BILGI
 AutoStyria, phbot'a styria kaydını otomatikleştirmek için eklenebilecek ek bir eklentidir.
 Eklentinin 3 görevi vardır.
-- Hazırlık gorevi: botun botlamayı bırakmasını, kasabaya dönmesini, partiden ayrılmasını ve iş eşyasını donatmasını ve ardından kasabalardan herhangi birindeki Arena NPC'sine yürümesini saglar.
+- Hazırlık gorevi: botun kasmayi bırakmasını, kasabaya dönmesini, partiden ayrılmasını ve iş eşyasını donatmasını ve ardından kasabalardan herhangi birindeki Arena NPC'sine yürümesini saglar.
 - Kayıt: Kayıt koşulları karşılandığında, bot styria kaydını gönderebilir.
 - Tamamlama: Styria etkinliği sona erdiğinde, plugin kasmaya devam etmek için önceki Profil e doner ve botu tekrar baslatir yada shard fatique barini doldurmak icin chari dc yapar.
 
