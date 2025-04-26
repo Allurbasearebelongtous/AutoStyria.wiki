@@ -84,4 +84,8 @@ A4: you getting this error because you are entering wrong time format in registe
 ![image](https://github.com/user-attachments/assets/1d03e67a-c249-412e-acba-8d393de697be)
 
    
+Q4: Im getting the following error  when I press Generate button on bot window. why is that? AutoStyria-plugin: ❌ Your training profile is same as the AutoStyria profile! This profile should only be used by the plugin!
+A$: as the error states, you are using AutoStyria profile as a training profile. this profile should only be used by the AutoStyria plugin. make sure that you selected the correct training profile you normally use in bot.
+![image](https://github.com/user-attachments/assets/c2d921ce-f5fc-4251-9105-bfbf37a9256e)
 
+The preparation conditions will be added to your normal training profile once the Generate button pressed. When the preparation step begins, plugin will first check the condition on your training profile than swap your current profile to AutoStyria before leaving party, starting bot etc. The reason for this process is because, plugin should not modify your normal training profile other than the conditions it needs, so that you can continue from where you left of, without worrying something critical changed on your training profile.
