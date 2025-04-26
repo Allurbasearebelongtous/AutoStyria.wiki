@@ -55,7 +55,7 @@ There is nothing else should be done on your end. it should do the preperation, 
 
 Q1: my char just waits in npc. how can i tell if it actually doing something?
 
-A1: plugin has 3 step tasks to complete. during each step you will get a validation log in chat window.for successful preparation, look for the following validation log entry
+A: plugin has 3 step tasks to complete. during each step you will get a validation log in chat window.for successful preparation, look for the following validation log entry
 
 ![image](https://github.com/user-attachments/assets/1070228d-716a-45a1-8ede-b0134aba34c2)
 for successful registration, look for the following validation log entry.
@@ -70,7 +70,7 @@ Q2: Im getting this warning after the char walks to arena NPC. what does it mean
 
 ![image](https://github.com/user-attachments/assets/b0d567f7-c79f-4d33-b7f9-5e309277f420)
 
-A2: If you haven't tick the following in plugin window, you will get this warning.
+A: If you haven't tick the following in plugin window, you will get this warning.
 
 ![image](https://github.com/user-attachments/assets/067ece21-343f-4143-960e-1531428af295)
 
@@ -82,7 +82,7 @@ Q3: im getting the following error why is that?  AutoStyria-plugin:
 
 ❌ Invalid time format: '09:x0'. Expected format is HH:MM.
 
-A4: you getting this error because you are entering wrong time format in register at field. make sure you are using correct HH:MM format.
+A: you getting this error because you are entering wrong time format in register at field. make sure you are using correct HH:MM format.
 
 ![image](https://github.com/user-attachments/assets/1d03e67a-c249-412e-acba-8d393de697be)
 
@@ -106,10 +106,13 @@ A: you need to select a valid 2 days from the plugin gui before pressing the but
 ![image](https://github.com/user-attachments/assets/c7190bfc-08b5-4ee1-af90-3684105d3fda)
 
 Q6: My char doesn't wear any dress.
+
 A: make sure there is a job dress in your inventory.
 
 Q7: Yea mr genius! ofcourse i do have a job dress in my inventory but still doesn't wear it.
+
 A:  Make sure there are no more than 1 job dress in your inventory. Also make sure the job dress needs to be same eu/ch type as your char and the job level of the dress is not higher than your char's job level.
 
 Q8: I can wear the job dress now! great but now it doesn't take it off after the Styria completes.
+
 A: make sure "ignore unequpping job item" is not ticked in bot window. Also make sure there is enough space in your inventory.
