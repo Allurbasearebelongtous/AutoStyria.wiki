@@ -66,6 +66,16 @@ There is nothing else should be done on your end. it should do the preperation, 
 
   ![image](https://github.com/user-attachments/assets/280d6b00-997e-4dda-8d83-a267fedfe96a)
 
+- Q: Im getting this warning after the char walks to arena NPC. what does it mean?
+
+![image](https://github.com/user-attachments/assets/b0d567f7-c79f-4d33-b7f9-5e309277f420)
+  A: If you haven't tick the following in plugin window, you will get this warning.
+
+![image](https://github.com/user-attachments/assets/067ece21-343f-4143-960e-1531428af295
+Currently plug in only supports ISRO for auto registration because of this an option to not let bot to register automaticly added in.
+if you need to untick this option, make sure to register the styria manually via manager. this can be done by selecting all the characters in the group,
+right click on them and choosing Stria option.
+
 
    
 
