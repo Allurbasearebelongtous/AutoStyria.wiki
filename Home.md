@@ -51,7 +51,7 @@ There is nothing else should be done on your end. it should do the preperation, 
 - If your starting profile has party matching registration active, your char won't be able to go to styria. this is because if you have a party matching active, you cannot equip the job dress.
 - plugin doesn't work on 31.0.8. The reason for this is because bot is not calling python functions correctly. the plugin is developed on 31.0.1 and has no known issues. untill a bot fix, its recommended to use a version that doesn't have this python function callback problem
 
-### FQA
+### FAQ
 
 - Q: my char just waits in npc. how can i tell if it actually doing something?
 
@@ -64,7 +64,7 @@ There is nothing else should be done on your end. it should do the preperation, 
   ![image](https://github.com/user-attachments/assets/ac5936c5-d22f-471c-91b9-035c888ed488)
   for successful completion after styria ends, look for the following validation log entry. please note if you did not activate disconnect, you will get a different validation log entry. 
 
-![image](https://github.com/user-attachments/assets/280d6b00-997e-4dda-8d83-a267fedfe96a)
+  ![image](https://github.com/user-attachments/assets/280d6b00-997e-4dda-8d83-a267fedfe96a)
 
 
    
