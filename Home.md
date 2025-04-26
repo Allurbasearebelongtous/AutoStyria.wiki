@@ -53,8 +53,9 @@ There is nothing else should be done on your end. it should do the preperation, 
 
 ### FAQ
 
-Q: my char just waits in npc. how can i tell if it actually doing something?
-A: plugin has 3 step tasks to complete. during each step you will get a validation log in chat window.for successful preparation, look for the following validation log entry
+Q1: my char just waits in npc. how can i tell if it actually doing something?
+
+A1: plugin has 3 step tasks to complete. during each step you will get a validation log in chat window.for successful preparation, look for the following validation log entry
 
 ![image](https://github.com/user-attachments/assets/1070228d-716a-45a1-8ede-b0134aba34c2)
 for successful registration, look for the following validation log entry.
@@ -65,11 +66,11 @@ for successful completion after styria ends, look for the following validation l
 
 ![image](https://github.com/user-attachments/assets/280d6b00-997e-4dda-8d83-a267fedfe96a)
 
-Q: Im getting this warning after the char walks to arena NPC. what does it mean?
+Q2: Im getting this warning after the char walks to arena NPC. what does it mean?
 
 ![image](https://github.com/user-attachments/assets/b0d567f7-c79f-4d33-b7f9-5e309277f420)
 
-A: If you haven't tick the following in plugin window, you will get this warning.
+A2: If you haven't tick the following in plugin window, you will get this warning.
 
 ![image](https://github.com/user-attachments/assets/067ece21-343f-4143-960e-1531428af295
 
