@@ -78,6 +78,10 @@ Currently plug in only supports ISRO for auto registration because of this an op
 if you need to untick this option, make sure to register the styria manually via manager. this can be done by selecting all the characters in the group,
 right click on them and choosing Stria option.
 
+Q3: im getting the following error why is that?  AutoStyria-plugin: ❌ Invalid time format: '09:x0'. Expected format is HH:MM.
+A4: you getting this error because you are entering wrong time format in register at field. make sure you are using correct HH:MM format.
+
+![image](https://github.com/user-attachments/assets/1d03e67a-c249-412e-acba-8d393de697be)
 
    
 
