@@ -105,3 +105,11 @@ A: you need to select a valid 2 days from the plugin gui before pressing the but
 
 ![image](https://github.com/user-attachments/assets/c7190bfc-08b5-4ee1-af90-3684105d3fda)
 
+Q6: My char doesn't wear any dress.
+A: make sure there is a job dress in your inventory.
+
+Q7: Yea mr genius! ofcourse i do have a job dress in my inventory but still doesn't wear it.
+A:  Make sure there are no more than 1 job dress in your inventory. Also make sure the job dress needs to be same eu/ch type as your char and the job level of the dress is not higher than your char's job level.
+
+Q8: I can wear the job dress now! great but now it doesn't take it off after the Styria completes.
+A: make sure "ignore unequpping job item" is not ticked in bot window. Also make sure there is enough space in your inventory.
