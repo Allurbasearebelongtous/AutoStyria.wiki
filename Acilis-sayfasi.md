@@ -53,3 +53,89 @@ Bu işlemler sonrasında sizin manuel olarak yapmanız gereken herhangi bir işl
 * Başlangıç profilinizde parti eşleştirme kaydı aktifse, karakter Styria’ya gidemez. Çünkü bu durumda iş kıyafeti giyilemez.
 
 * Eklenti, phBot’un 31.0.8 sürümünde çalışmamaktadır. Bunun nedeni, botun Python fonksiyonlarını doğru şekilde çağırmamasıdır.Eklenti, 31.0.1 sürümünde geliştirilmiş olup bilinen bir sorunu bulunmamaktadır. Yeni bir düzeltme gelene kadar, Python fonksiyon çağrılarında sorun yaşamayan bir sürüm kullanmanız önerilir.
+
+
+### FAQ
+
+S1: Karakterim sadece NPC'nin yanında bekliyor. Gerçekten bir şey yapıp yapmadığını nasıl anlayabilirim?
+
+Cevap:
+Eklenti, tamamlanması gereken 3 adımlı bir görev süreci yürütür. Her adımda, log penceresinde bir doğrulama mesajı göreceksiniz.
+hazırlığın doğru bi şekilde yapıldığını doğrulamak için aşağıdaki mesajı gözleyin:
+
+![image](https://github.com/user-attachments/assets/1070228d-716a-45a1-8ede-b0134aba34c2)
+
+Kayıt aşamasının doğru bi şekilde yapıldığını doğrulamak için aşağıdaki mesajı gözleyin:
+
+![image](https://github.com/user-attachments/assets/ac5936c5-d22f-471c-91b9-035c888ed488)
+
+Styria tamamlandıktan sonra başarılı bir şekilde bitirdiğini doğrulamak için aşağıdaki mesajı gözleyin
+Not: Eğer "disconnect" özelliğini aktif etmediyseniz farklı bir doğrulama mesajı göreceksiniz.
+
+![image](https://github.com/user-attachments/assets/280d6b00-997e-4dda-8d83-a267fedfe96a)
+
+S2: Karakterim arena NPC'sine yürüdükten sonra şu uyarıyı alıyorum. Ne anlama geliyor?
+
+![image](https://github.com/user-attachments/assets/b0d567f7-c79f-4d33-b7f9-5e309277f420)
+
+Cevap:
+Eklenti penceresinde aşağıdaki seçeneği işaretlemediysen bu uyarıyı alırsın:
+
+![image](https://github.com/user-attachments/assets/067ece21-343f-4143-960e-1531428af295)
+
+Şu anda eklenti sadece iSRO sunucularında otomatik kayıt destekliyor.
+Bu yüzden eklentiye otomatik kayıt yaptırmamak için bu seçenek eklendi.
+Eğer bu seçeneği kaldırmak istiyorsanız, kayıt işlemini manager üzerinden elle yapmanız gerekiyor.
+Bunun için grup içindeki tüm karakterleri seçip, sağ tıklayıp "Styria" seçeneğini kullanabilirsiniz.
+
+S3: Şu hatayı alıyorum, neden?
+
+AutoStyria-plugin: ❌ Invalid time format: '09:x0'. Expected format is HH:MM.
+
+Cevap:
+Bu hatayı alma sebebiniz "register at" kısmına yanlış zaman formatı girmiş olmanızdan dolayı.
+
+![image](https://github.com/user-attachments/assets/1d03e67a-c249-412e-acba-8d393de697be)
+
+   
+Q4: Eklentide "Generate" butonuna bastığımda şu hatayı alıyorum, neden?
+
+AutoStyria-plugin: ❌ Your training profile is same as the AutoStyria profile! This profile should only be used by the plugin!
+
+Cevap:
+Hata mesajında söylendiği gibi, AutoStyria profilini normal training profili olarak kullanıyorsunuz.
+Bu profil sadece AutoStyria eklentisi tarafından kullanılmalıdır.
+Botta, normalde kullandığınız profili seçtiğinizden emin ol.
+
+![image](https://github.com/user-attachments/assets/c2d921ce-f5fc-4251-9105-bfbf37a9256e)
+
+"Generate" tuşuna bastığınızda, eklenti bazı kondisyonları normal kullandığınız profile ekleyecektir.
+Hazırlık başladığında eklenti, önce mevcut normal profiline attiğı kondisyonlara bakar, sonrada karakteri partiden çıkarma ve botu başlatma gibi işlemleri yapmadan önce profili "AutoStyria" profiline geçirir.
+Bunun nedeni, normal profilinide kritik bir değişiklik yapmamak ve işlemler bittiğinde eskisi gibi kasılmanıza devam edebilmenizi sağlamaktır.
+
+Q5: "Generate" tuşuna bastığımda şu hatayı alıyorum, neden?
+
+AutoStyria-plugin: ❌ No valid date is selected for Syria day 1
+
+Cevap:
+tuşa basmadan önce eklenti de geçerli 2 gün seçmeniz gerekiyor
+
+![image](https://github.com/user-attachments/assets/c7190bfc-08b5-4ee1-af90-3684105d3fda)
+
+S6: Karakterim hiçbir kıyafet giymiyor.
+
+Cevap:
+Envanterinde bir job kıyafeti olduğundan emin ol.
+
+S7: Tabii ki var bir job kıyafeti envanterimde, ama yine de giymiyor!
+
+Cevap:
+Envanterinde birden fazla job kıyafeti olmadığından emin ol.
+Ayrıca kıyafetin karakterinin Avrupa/Çin (EU/CH) türüne uygun olduğundan ve kıyafet seviyesinin karakterinin meslek seviyesinden yüksek olmadığından emin ol.
+
+S8: Artık kıyafeti giyiyor! Süper, ama Styria bitince çıkarmıyor.
+
+Cevap:
+Bot penceresinde "ignore unequipping job item" seçeneğinin işaretli olmadığından emin ol.
+Ayrıca envanterinde boş yer olduğundan da emin ol.
+
