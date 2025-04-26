@@ -54,12 +54,16 @@ There is nothing else should be done on your end. it should do the preperation, 
 ### FQA
 
 - Q: my char just waits in npc. how can i tell if it actually doing something?
+
   A: plugin has 3 step tasks to complete. during each step you will get a validation log in chat window.
   for successful preparation, look for the following validation log entry
+
   ![image](https://github.com/user-attachments/assets/1070228d-716a-45a1-8ede-b0134aba34c2)
   for successful registration, look for the following validation log entry.
+
   ![image](https://github.com/user-attachments/assets/ac5936c5-d22f-471c-91b9-035c888ed488)
   for successful completion after styria ends, look for the following validation log entry. please note if you did not activate disconnect, you will get a different validation log entry. 
+
 ![image](https://github.com/user-attachments/assets/280d6b00-997e-4dda-8d83-a267fedfe96a)
 
 
